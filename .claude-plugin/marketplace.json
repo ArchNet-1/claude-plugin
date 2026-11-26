@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "archnet",
+  "description": "ArchNet's free Unity tools for coding agents.",
+  "owner": {
+    "name": "ArchNet",
+    "url": "https://archnet-plateform.fr"
+  },
+  "plugins": [
+    {
+      "name": "archnet-unity",
+      "version": "1.0.0",
+      "source": "./",
+      "description": "Builds Unity 6 games faster with ArchNet's free packages: complete services added in one click by the ArchNet Hub.",
+      "homepage": "https://archnet-plateform.fr",
+      "license": "MIT",
+      "keywords": ["unity", "gamedev", "archnet"]
+    }
+  ]
+}

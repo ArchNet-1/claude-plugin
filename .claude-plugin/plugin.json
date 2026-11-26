@@ -1,0 +1,14 @@
+{
+  "name": "archnet-unity",
+  "displayName": "ArchNet for Unity",
+  "version": "1.0.0",
+  "description": "Builds Unity 6 games faster with ArchNet's free packages: complete services (main menu, settings, save, inputs, localization, popups, notifications, API…) added in one click by the ArchNet Hub instead of written from scratch.",
+  "author": {
+    "name": "ArchNet",
+    "url": "https://archnet-plateform.fr"
+  },
+  "homepage": "https://archnet-plateform.fr",
+  "repository": "https://github.com/ArchNet-1/claude-plugin",
+  "license": "MIT",
+  "keywords": ["unity", "gamedev", "archnet", "menu", "settings", "save", "localization", "input-system"]
+}
